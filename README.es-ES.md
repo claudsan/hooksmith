@@ -21,7 +21,7 @@
   <a href="README.es-ES.md">🇪🇸 Versión en Español</a> •
   <a href="CONTRIBUTING.es-ES.md">🛠️ Documentación Técnica y Arquitectura</a> •
   <a href="https://claudsan.github.io/hooksmith/?lang=es">🌐 Sitio Oficial</a> •
-  ⚡ App Hermana: <a href="https://claudsan.github.io/loadsmith/"><strong>LoadSmith</strong></a>
+  ⚡ Apps Hermanas: <a href="https://claudsan.github.io/loadsmith/"><strong>LoadSmith</strong></a> • <a href="https://claudsan.github.io/messagesmith/#family"><strong>MessageSmith</strong></a>
 </p>
 
 ---
@@ -200,6 +200,18 @@ Hooksmith guarda tus datos en una base de datos SQLite local en la carpeta de da
 - **Linux:** `~/.config/Hooksmith/hooksmith.db`
 
 Ningún dato se envía a servidores externos.
+
+---
+
+## ⚡ La Familia \*Smith — Ecosistema Local-First
+
+**Hooksmith** forma parte de la familia **\*Smith**: herramientas de escritorio rápidas, 100% offline y open source, hechas de dev a dev sin dependencias en la nube:
+
+| Herramienta | Enfoque | Descripción | Enlace |
+| :--- | :--- | :--- | :--- |
+| 🔥 **Hooksmith** | `HTTP • Webhooks • Mocks` | Intercepta tráfico HTTP/HTTPS, crea mocks con SSL automático, dispara callbacks asíncronos y haz replay offline. | 📍 *Estás aquí* |
+| ⚡ **LoadSmith** | `Carga • Estrés • Benchmark` | Forja local de pruebas de carga y humo con percentiles P95/P99 en tiempo real y diagnóstico ejecutivo claro. | [claudsan.github.io/loadsmith](https://claudsan.github.io/loadsmith/) |
+| 📡 **MessageSmith** | `Kafka • RabbitMQ • DLQ` | Forja local de Kafka y RabbitMQ — inspecciona tópicos y colas, haz Safe Peek, reenvía DLQs de forma segura y gestiona schemas en una sola app. | [claudsan.github.io/messagesmith](https://claudsan.github.io/messagesmith/#family) |
 
 ---
 
